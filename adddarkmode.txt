@@ -2,3 +2,4 @@ text
 emoji
 dark mode
 payment shoadd
+and othrt
